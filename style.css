@@ -1,0 +1,77 @@
+#container{
+    width: 1000px;
+    margin: 0 auto;
+}
+
+h1{
+    font-family: "微軟正黑體", sans-serif;
+    font-size: 28pt;
+    color: hwb(299 49% 0%);
+}
+
+.classroom{
+    font-size: 18pt;
+    font-weight: bold;
+    color: rgb(255, 170, 242);
+}
+   
+.about{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24;
+    border-left: 10pt solid;
+    border-color: rgb(253, 192, 239);
+    padding-left: 10px;
+}
+
+.aboutcontent{
+    line-height: 2em;
+}
+
+.pic{
+    margin-top: 50px;
+    margin-left: 258px;
+    margin-bottom: 50px;
+    border: 5pt dotted;
+    border-color: rgb(239, 123, 132);
+}
+
+.schoollink{
+    border-bottom: 5px dotted;
+    padding-bottom: 50px;
+}
+
+table{
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+table,th,td{
+    border: 1px solid hsl(0, 62%, 58%)
+}
+
+th,td{
+    padding: 10px;
+}
+
+.iconlist{
+    list-style: none;
+    padding-left: 0;
+    margin-left: 0;
+}
+
+.iconlist li{
+    position: relative;
+    padding-left: 28px;
+    line-height: 1.6;
+}
+
+.iconlist li::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.4em;
+    width: 16px;
+    height: 16px;
+    background: url(didi.png) no-repeat center/contain;
+
+}
